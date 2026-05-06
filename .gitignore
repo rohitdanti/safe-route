@@ -1,0 +1,31 @@
+node_modules/
+.pnpm-store/
+.turbo/
+dist/
+build/
+coverage/
+.DS_Store
+
+# Environment files — copy .env.shared.example to .env.shared and fill in values
+.env
+.env.*
+!.env.*.example
+.env.local.override
+
+# Runtime files
+.run/
+
+# Gradle caches
+.gradle/
+*.class
+
+apps/*/node_modules/
+services/*/node_modules/
+packages/*/node_modules/
+
+apps/*/dist/
+services/*/dist/
+packages/*/dist/
+
+.idea/
+.vscode/*.code-workspace

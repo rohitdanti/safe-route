@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: operator-service
+  flyway:
+    enabled: false
+
+server:
+  port: 8084

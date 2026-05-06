@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: payment-service
+  flyway:
+    enabled: false
+
+server:
+  port: 8083

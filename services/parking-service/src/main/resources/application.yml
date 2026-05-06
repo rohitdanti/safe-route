@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: parking-service
+  flyway:
+    enabled: false
+
+server:
+  port: 8081

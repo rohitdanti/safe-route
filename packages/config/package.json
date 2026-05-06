@@ -1,0 +1,21 @@
+{
+  "name": "@saferoute/config",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./eslint": "./eslint.config.mjs",
+    "./prettier": "./prettier.config.mjs",
+    "./tsconfig.base": "./tsconfig.base.json"
+  },
+  "peerDependencies": {
+    "eslint": "^9.24.0",
+    "prettier": "^3.5.3",
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "@eslint/js": "^9.39.1",
+    "globals": "^16.4.0",
+    "typescript-eslint": "^8.46.2"
+  }
+}

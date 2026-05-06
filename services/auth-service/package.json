@@ -1,0 +1,25 @@
+{
+  "name": "@saferoute/auth-service",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/server.js",
+  "types": "./dist/server.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx watch src/server.ts",
+    "lint": "eslint src --config ../../packages/config/eslint.config.mjs",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@saferoute/config": "workspace:*",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.5.2",
+    "eslint": "^9.24.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.8.3"
+  }
+}
