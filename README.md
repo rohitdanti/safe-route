@@ -2,7 +2,7 @@
 
 SafeRoute is a commuter-focused platform for comparing safer routes, finding nearby parking, reserving parking, paying for reservations, and receiving live updates.
 
-This repository is being built in phases. The current focus is Phase 0: foundation.
+This repository is being built in phases.
 
 ## Current Status
 
