@@ -4,20 +4,6 @@ SafeRoute is a commuter-focused platform for comparing safer routes, finding nea
 
 This repository is being built in phases.
 
-## Current Status
-
-- Step 1 complete: base folder structure created
-- Step 2 complete: root workspace initialization
-- Step 3 complete: shared JS/TS config packages created
-- Step 4 complete: Node service scaffolds created
-- Step 5 complete: Java service scaffolds created
-- Step 6 complete: Go route-service scaffold created
-- Step 7 complete: Python notification worker scaffold created
-- Step 8 complete: health endpoint contract standardized
-- Steps 9–11 complete: Docker Compose, Prometheus, and Grafana configs created and runtime-verified
-- Step 12 complete: README and architecture docs
-- Step 13 complete: CI pipeline added
-- Step 14 complete: full baseline verification passed — all services healthy, all infra containers running
 
 ## Repository Layout
 
